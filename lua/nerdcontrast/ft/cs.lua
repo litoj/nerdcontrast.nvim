@@ -5,4 +5,5 @@ return {
 	['@lsp.type.xmlDocCommentAttributeQuotes.cs'] = 'String',
 	['@lsp.type.punctuation'] = '@punctuation',
 	['@lsp.type.operatorOverloaded'] = { underdotted = true, sp = 'Fg1' },
+	['@lsp.type.recordClass'] = 'Type',
 }
